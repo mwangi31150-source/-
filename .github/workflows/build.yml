@@ -12,7 +12,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.7'
-      - run: unzip -o DOC-20261205-WA0029.zip
+            - run: unzip -o DOC-20261205-WA0031.zip
       - run: gradle -p BingwaAuto assembleDebug
       - uses: actions/upload-artifact@v4
         with:
